@@ -4,6 +4,10 @@ Free Windows companion app for Foxhole logistics planning and repetitive input Q
 
 Foxhole Helper is free to download and use. It is a fan-made project and is not affiliated with Siege Camp.
 
+![Foxhole Helper logistics calculator](docs/images/foxhole-helper-logistics.png)
+
+![Foxhole Helper arty calculator](docs/images/foxhole-helper-arty.png)
+
 ## Download
 
 Go to the Releases page:
@@ -22,13 +26,25 @@ Alternative download:
 
 ## Features
 
-- Autoclicker hotkeys for common repetitive actions: driving, building, pulling, harvesting, and artillery reload/fire loops.
-- Logistics calculator with prepared FoxholeLogi data.
-- Factory and Mass Production Factory planning.
-- Faction filters, category filters, queue totals, crate counts, and MPF discount math.
-- Optional calculator icon packs.
-- Tray mode so hotkeys can keep working while the main window is hidden.
-- Built-in update checks through this public release repository.
+Foxhole Helper has three main tabs:
+
+- **Autoclicker**: user-started hotkeys for repetitive input: hold W/S, repeated left click, Shift+left click pulling, hold left mouse, and artillery reload/fire loops.
+- **Logistics Calculator**: Factory and Mass Production Factory planning using prepared FoxholeLogi data.
+- **Arty Calculator**: map-based artillery helper with world/hex maps, source and target placement, range checks, wind input, and local shot statistics.
+
+Logistics tools include:
+
+- Neutral, Warden, and Colonial faction filters.
+- Factory and MPF modes with MPF discount math.
+- Category filters, item grids, queue totals, crate counts, and material totals.
+- Optional icon packs: FoxholeLogi icons or Clean Icons Essential.
+- Local prepared data and bundled assets for offline use.
+
+App behavior:
+
+- Tray mode keeps hotkeys available while the window is hidden.
+- Built-in update checks use this public release repository.
+- Settings include language, UI scale, font, app icon, calculator defaults, icon pack, and update preferences.
 
 ## Notes
 
